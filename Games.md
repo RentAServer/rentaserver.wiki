@@ -6,7 +6,7 @@ These games will be available during the initial testing phase
 * Left 4 Dead 2
 
 ### Planned support
-These games will be added during or after the final release, as they are persistent map games
+These games will be added during or after the final release, as they are [persistent map](Persistent-Map) games
 
 * Minecraft
 * Terraria
